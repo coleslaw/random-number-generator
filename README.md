@@ -16,4 +16,4 @@ python random_generator.py --runs 1000 --count 10 --low 1 --high 100
 
 ## Credits
 
-Code written by **Mai** ✨ (with love for Hung)
+Code written by **Mai** ✨ (with love for Ga 🐔)
